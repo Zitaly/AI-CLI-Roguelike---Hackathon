@@ -1,0 +1,58 @@
+Idea: 
+You run through a mystery dungeon and have to face a final boss on the last floor.
+The dungeon is reconstructed on each run, and this custom dungeon is stored in a dictionary with tags, where each floor corresponds with a theme.
+    Dungeon floors have artifacts that give stat buffs to the user. These can be combat or noncombat.
+    Floor themes dictate items.
+On the final floor, which always has the same theme, tech, the player faces a boss.
+    
+Artifacts are stored within a nested dictionary that has their stats and description.
+    description contains a tidbit about the item.
+    Stats has statistical information.
+player:
+    Player has an attack, speech, and defense stat.
+    When fighting, the player can block or attack
+
+    Classes:
+    Player:
+        Traits:
+            health: int # 100
+            attack: int # starts at 10. how much damage dealt. Augmented by artifacts.
+            defense: int # starts at 5. mitigates attack
+            artifacts: dict # Stores items. Nested. Items are their own dict, and they have stats and description
+        Actions:
+            inspect: inspects the room for items.
+            move: move to another room
+
+    
+    Boss:
+        traits:
+            health: int # 500
+            attack: int # starts at 40
+            defense: int # starts at 5. mitigates attack
+        Actions:
+
+    Dungeon:
+        Traits:
+    floor:
+        Traits:
+            rooms: int # random from 1-4
+            theme: string 
+            roomlist: list # List of rooms.
+    
+    room:
+        Traits:
+            turncount: int # number of actions that can be taken in the room. Does not affect move.
+            itemchance: int # the chance of an item to appear upon inspect being used. Goes down after an item is found.
+            isexitroom: bool # Leads to the next floor. Gives player the option to move to the next floor.
+
+    
+
+Floor themes: Fire, Water, Ground, Tech, Nature, Poison
+
+Item format: Name - Description - Stats
+Fire items: focus on damage and decreasing enemy defense. However, the player takes damage each turn.
+Water items: focus on healing per turn, but they slightly decrease damage
+Ground items: focus on defense, bu it reduces healing.
+
+
+Use gemini API to describe the floor's appearance.
