@@ -7,6 +7,9 @@ A text-based roguelike dungeon crawler built in Python. The player can explore p
 collect themed artifacts, recruit companions, build race and artifact synergies, and defeat bosses
 with several different combat and dialogue outcomes.
 
+## Purpose
+The purpose of this project was to see how agentic coding can work for creating simple games and to test out the use of AI APIs.
+
 
 ## Features
 
