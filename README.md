@@ -12,7 +12,7 @@ with several different combat and dialogue outcomes.
 
 - Procedurally generated dungeon layouts and room connections
 - Three to five regular floors plus a final boss floor
-- Eleven playable races with distinct stats and special moves
+- Multiple playable races with distinct stats and special moves
 - Artifact themes, synergies, attunements, legendary items, and equipment upgrades
 - Minor enemies, elite enemies, packs, traps, shrines, merchants, events, and companions
 - Adaptive enemy AI with expectimax planning and block-habit learning
